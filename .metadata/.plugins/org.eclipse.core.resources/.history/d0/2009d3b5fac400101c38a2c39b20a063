@@ -1,0 +1,7 @@
+package com.example.demo.model.logic;
+
+public interface UserLogic {
+	
+	// get user by email
+	UserInfoEntiy getUserByEmail(String Email);
+}

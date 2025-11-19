@@ -1,0 +1,4 @@
+spring.application.name=ChatBackend
+
+
+spring.data.mongodb.uri= mongodb+srv://admin:admin@zuitt-bootcamp.xuatuvr.mongodb.net/ChatApp?retryWrites=true&w=majority

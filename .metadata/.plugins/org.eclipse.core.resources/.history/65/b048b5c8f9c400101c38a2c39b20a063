@@ -1,0 +1,13 @@
+package com.example.demo.model.dao.entity;
+
+import org.springframework.data.mongodb.core.mapping.Document;
+
+import lombok.Data;
+
+@Data
+@Document(collection="users")
+public class UserInfoEntity {
+	
+	
+
+}

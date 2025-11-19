@@ -1,0 +1,8 @@
+package com.example.demo.model.modeldto;
+
+import lombok.Data;
+
+@Data
+public class ModelUserDto {
+
+}

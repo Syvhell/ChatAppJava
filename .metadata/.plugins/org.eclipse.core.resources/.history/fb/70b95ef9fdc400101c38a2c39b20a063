@@ -1,0 +1,8 @@
+package com.example.demo.controller.webdto;
+
+import lombok.Data;
+
+@Data
+public class UserControllerWebDto {
+
+}

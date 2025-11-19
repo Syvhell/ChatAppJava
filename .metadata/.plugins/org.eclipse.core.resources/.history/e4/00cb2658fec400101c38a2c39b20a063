@@ -1,0 +1,14 @@
+package com.example.demo.controller.webdto;
+
+import lombok.Data;
+
+@Data
+public class UserWebDto {
+	
+	private String id;
+	private String name;
+	private String email;
+	private String avatar;
+	private String password;
+	
+}
